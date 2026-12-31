@@ -1,0 +1,6 @@
+{
+  "name": "BACCHA — MY FAVOURITE PART OF 2027",
+  "description": "A personalised New Year 2027 digital love letter, interactive scrapbook, and cinematic romantic experience made for Rishim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
